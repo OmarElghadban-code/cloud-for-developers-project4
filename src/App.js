@@ -6,9 +6,11 @@ function App() {
     <div className="App">
       <header className="App-header">
         <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
+
+        <h1>Cloud for Developers - Project 4</h1>
+        <p>Created by Omar Elghadban</p>
+        <p>Successfully deployed using AWS CodePipeline!</p>
+
         <a
           className="App-link"
           href="https://reactjs.org"
