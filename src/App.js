@@ -9,7 +9,7 @@ function App() {
 
         <h1>Cloud for Developers - Project 4</h1>
         <p>Created by Omar Elghadban</p>
-        <p>Successfully deployed using AWS CodePipeline!</p>
+        <p>Successfully deployed using AWS CodePipeline from the master branch!</p>
 
         <a
           className="App-link"
